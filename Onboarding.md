@@ -25,7 +25,7 @@
    - [Nomenclatura](https://tilburgsciencehub.com/topics/automation/version-control/advanced-git/naming-git-branches/)
 9. Funcionament amb VSC (Linter + Prettier) i config de Tailwind + sort de classes
 10. Fucionament consola navegador pel que fa a peticions i rendiment
-11. Funcionament de les PR: revsions, checks, pre-deploy
+11. Funcionament de les PR: revisions, checks, pre-deploy
     - [SonarCloud](https://www.sonarsource.com/products/sonarcloud/)
 
 ***
