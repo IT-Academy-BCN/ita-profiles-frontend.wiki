@@ -27,3 +27,36 @@
 10. Fucionament consola navegador pel que fa a peticions i rendiment
 11. Funcionament de les PR: revsions, checks, pre-deploy
     - [SonarCloud](https://www.sonarsource.com/products/sonarcloud/)
+
+***
+
+> @XX --> XX....
+
+1.
+2.
+3.
+...
+***
+
+> @XX --> XX....
+
+1.
+2.
+3.
+...
+***
+
+> @XX --> XX....
+
+1.
+2.
+3.
+...
+***
+
+> @XX --> XX....
+
+1.
+2.
+3.
+...
