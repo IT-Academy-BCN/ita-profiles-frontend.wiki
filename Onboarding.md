@@ -16,7 +16,7 @@
 4. Recursos ReactTS
    - [Guia](https://nikosantis.dev/blog/guia-basica-de-supervivencia-en-react-con-typescript)
    - [Crash course](https://www.youtube.com/watch?v=TPACABQTHvM)
-5. Aclarir la dinàmica amb el Figma i els temes de com agafar les mides i relacionarles amb les classes de Tailwind
+5. Aclarir la dinàmica amb el Figma i els temes de com agafar les mides i relacionar-les amb les classes de Tailwind
 6. Aclarir temes d'endpoints i recursos amb BE (Swagger)
    - [Swaggger](https://itaperfils.eurecatacademy.org/api/documentation#/)
 7. Aclarir en Github els temes de projecte: issues, nomenclatures, idioma, rols, responsabilitats...
